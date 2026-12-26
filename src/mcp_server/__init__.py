@@ -1,0 +1,1 @@
+"""FastMCP stdio server package."""
